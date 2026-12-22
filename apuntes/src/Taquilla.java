@@ -92,7 +92,30 @@ public class Taquilla {
                 continue;
             }
 
+
+            int mejorFila=-1;
+            int mejorColumna=-1;
+            int mejorDistancia=Integer.MAX_VALUE;
+
+            for (int columnas=0; columnas<8; columnas ++){
+                boolean hayHueco=true;
+                for (int paso= 0; paso<numeroEntradas; paso++){
+                    if (sala[columnas][paso]==1 || sala[columnas][paso]==2 || sala[columnas][paso]==3){
+                        hayHueco=false;
+                        break;
+                    }
+                }
+            }
+
+
+
+
+
+
+
+
         }
+
 
 
 
